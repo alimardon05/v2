@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(taskkill /F /IM java.exe 2>&1)",
+      "PowerShell(taskkill /F /IM javaw.exe 2>&1)",
+      "Bash(./gradlew :app:installDebug --no-daemon --max-workers=2)",
+      "PowerShell(cd \"D:\\\\SleepSense\"; $env:GRADLE_OPTS = \"-Djava.nio.channels.spi.SelectorProvider=sun.nio.ch.WindowsSelectorProvider\"; $env:JAVA_OPTS = \"-Djava.nio.channels.spi.SelectorProvider=sun.nio.ch.WindowsSelectorProvider\"; .\\\\gradlew.bat :app:installDebug --no-daemon --max-workers=2 2>&1 | Select-Object -Last 30)",
+      "Bash(\"D:/AndroidStudio/jbr/bin/java.exe\" -version)",
+      "PowerShell(cd \"D:\\\\SleepSense\"; $env:JAVA_HOME = \"D:\\\\AndroidStudio\\\\jbr\"; $env:Path = \"$env:JAVA_HOME\\\\bin;\" + $env:Path; $env:GRADLE_OPTS = \"\"; $env:JAVA_OPTS = \"\"; .\\\\gradlew.bat :app:installDebug --no-daemon --max-workers=2 2>&1 | Select-Object -Last 30)",
+      "Bash(./gradlew :app:assembleDebug --no-daemon)"
+    ]
+  }
+}
